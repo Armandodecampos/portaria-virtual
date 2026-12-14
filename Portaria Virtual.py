@@ -1605,7 +1605,8 @@ class InstrucoesDialog(QDialog):
 
             • Nome completo<br>
             • CPF (Para estrangeiros: altere o país no sistema para habilitar outros documentos)<br>
-            • E-mail e Telefone<br>
+            • E-mail<br>
+            • Telefone<br>
             • Período de liberação<br><br>
 
             <b>Próximo passo:</b> Após o envio, o visitante receberá um e-mail com o link para cadastro. A autorização de acesso será emitida automaticamente após a conclusão.<br><br>
@@ -1617,7 +1618,8 @@ class InstrucoesDialog(QDialog):
 
             • Nome completo<br>
             • CPF ou documento de identidade (se estrangeiro)<br>
-            • E-mail e Telefone<br>
+            • E-mail<br>
+            • Telefone<br>
             • Período de liberação<br><br>
 
             <b>Próximo passo:</b> O visitante receberá o link de cadastro da Portaria Virtual por e-mail. A entrada será autorizada assim que o registro for finalizado.<br><br>
